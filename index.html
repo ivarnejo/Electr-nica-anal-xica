@@ -190,7 +190,7 @@ body.vr-active #minimap-wrap{display:none}
   var mat  = new THREE.MeshBasicMaterial();
   var mesh = new THREE.Mesh(geo,mat); scene.add(mesh);
   var SPHERE_R=500, FOV_MIN=30, FOV_MAX=100;
-  var lon=529.719999999999, lat=-20.70999999999997, fov=100;
+  var lon=599.3499999999992, lat=-5.970000000000019, fov=100;
 var autoRotate=true, isDown=false, lastX=0, lastY=0, moved=false;
   var lastPinch=0, touches=[];
 var vrActive=false, gyroActive=false;
@@ -667,7 +667,7 @@ d.audioObj = null; // Variable para almacenar y controlar el audio
     audioHotspots.push({lonDeg:d.lonDeg,latDeg:d.latDeg,dataURL:d.dataURL,label:d.label,color:d.color,size:d.size,el:wrapper});
   });
 // Load Quiz Hotspots
-  var qzDataArr=[{"lonDeg":-141.12478731107757,"latDeg":87.18997691351902,"color":"#111111","size":"42px","data":{"title":"Avanzando cara a segunda fase","subtitle":"Responde correctamente para poder acceder ao segundo mundo","successUrl":"file:///C:/Users/irene/Documents/Z2601005/ENTREGA/NUEVA%20ENTREGA/HTML/Mundo_2.html","questions":[{"text":"Cal é a función dunha resistencia nun circuíto?","answers":[{"text":"Aumentar o paso da corrente elécrica","correct":false},{"text":"Limitar o paso de corrente","correct":true},{"text":"Pechar o circuíto","correct":false},{"text":"Xenerar enerxía ","correct":false}]},{"text":"Cal é o equivalente á bomba hidráulica nun circuíto eléctrico?","answers":[{"text":"O moto","correct":false},{"text":"O condensador","correct":false},{"text":"A pila","correct":true},{"text":"O interruptor","correct":false}]},{"text":"Cal é a función dun condensador nun circuíto electrónico?","answers":[{"text":"Consumir enerxía cando o circuíto o precisa","correct":false},{"text":"Almacena carga eléctrica temporalmente","correct":true},{"text":"É a mesma que a dunha pila","correct":false},{"text":"É a mesma que a da resistencia","correct":false}]}]}}];
+  var qzDataArr=[{"lonDeg":-139.58724580920196,"latDeg":87.11552763651942,"color":"#111111","size":"42px","data":{"title":"Avanzando cara a segunda fase","subtitle":"Responde correctamente para poder acceder ao segundo mundo","successUrl":"file:///C:/Users/irene/Documents/Z2601005/ENTREGA/NUEVA%20ENTREGA/HTML/Electr%C3%B3nica%20anal%C3%B3xica/Mundo_2.html","questions":[{"text":"Cal é a función dunha resistencia nun circuíto?","answers":[{"text":"Aumentar o paso da corrente elécrica","correct":false},{"text":"Limitar o paso de corrente","correct":true},{"text":"Pechar o circuíto","correct":false},{"text":"Xenerar enerxía ","correct":false}]},{"text":"Cal é o equivalente á bomba hidráulica nun circuíto eléctrico?","answers":[{"text":"O moto","correct":false},{"text":"O condensador","correct":false},{"text":"A pila","correct":true},{"text":"O interruptor","correct":false}]},{"text":"Cal é a función dun condensador nun circuíto electrónico?","answers":[{"text":"Consumir enerxía cando o circuíto o precisa","correct":false},{"text":"Almacena carga eléctrica temporalmente","correct":true},{"text":"É a mesma que a dunha pila","correct":false},{"text":"É a mesma que a da resistencia","correct":false}]}]}}];
   var currentQuizData = null;
   qzDataArr.forEach(function(d){
     var wrapper=document.createElement('div'); wrapper.className='quiz-hotspot';
